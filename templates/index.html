@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support Queue</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <main class="page">
+    <header>
+      <div><p class="eyebrow">OPERATIONS</p><h1>Support queue</h1><p class="muted">Review incoming customer requests and suggested priorities.</p></div>
+      <button id="sync-button">Sync tickets</button>
+    </header>
+    <section class="toolbar">
+      <input id="search" type="search" placeholder="Search subject or customer">
+      <select id="priority-filter"><option value="">All priorities</option><option>high</option><option>medium</option><option>low</option></select>
+      <select id="status-filter"><option value="">All statuses</option><option>open</option><option>in_progress</option><option>resolved</option></select>
+    </section>
+    <p id="message" class="muted" role="status">Loading tickets…</p>
+    <section id="ticket-list" class="ticket-list"></section>
+  </main>
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

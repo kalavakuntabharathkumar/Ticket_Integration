@@ -1,0 +1,23 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #f4f6f8; color: #202b36; font: 15px/1.5 Arial, sans-serif; }
+.page { max-width: 1050px; margin: 48px auto; padding: 0 22px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+h1 { margin: 0; font-size: 30px; }
+.eyebrow { margin: 0 0 5px; color: #64748b; font-size: 11px; letter-spacing: 1.5px; }
+.muted { color: #687789; }
+button, select, input { border: 1px solid #ccd5df; border-radius: 6px; padding: 10px 12px; font: inherit; background: white; }
+button { background: #245c88; border-color: #245c88; color: white; cursor: pointer; }
+.toolbar { display: flex; gap: 10px; margin: 26px 0 12px; }
+.toolbar input { flex: 1; }
+.ticket-list { display: grid; gap: 10px; }
+.ticket { background: white; border: 1px solid #e0e6ec; border-radius: 8px; padding: 16px; }
+.ticket-top { display: flex; justify-content: space-between; gap: 16px; }
+.ticket h2 { margin: 0; font-size: 17px; }
+.ticket p { margin: 5px 0; color: #64748b; }
+.meta { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin-top: 12px; }
+.pill { background: #eef2f6; border-radius: 20px; padding: 3px 9px; font-size: 12px; }
+.pill.high { background: #ffe8e5; color: #a52b20; }
+.pill.medium { background: #fff3d9; color: #8a5a00; }
+.pill.low { background: #e4f4e9; color: #27643a; }
+.ticket select { margin-left: auto; padding: 6px 8px; }
+@media (max-width: 650px) { .toolbar, header { align-items: stretch; flex-direction: column; } }

@@ -1,0 +1,11 @@
+subject,description,priority
+Cannot access account,Login fails after password reset,high
+Payment was charged twice,Customer reports duplicate billing,high
+Service is unavailable,All users receive a server error,high
+Security concern,Possible unauthorized account activity,high
+Page loads slowly,Dashboard takes several seconds to open,medium
+Report export fails,CSV export gives an error for some records,medium
+Need help changing profile,Customer asks how to update contact details,low
+How do I reset password,User needs instructions for password reset,low
+Feature request,Customer asks for an additional dashboard filter,low
+Invoice question,Customer needs a copy of last month's invoice,low
