@@ -34,3 +34,8 @@ def test_agent_can_update_status(client):
     response = client.patch("/api/tickets/1", json={"status": "resolved"})
     assert response.status_code == 200
     assert response.json["status"] == "resolved"
+
+
+def test_unknown_ticket_returns_404(client):
+    response = client.patch("/api/tickets/999", json={"status": "resolved"})
+    assert response.status_code == 404
