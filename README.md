@@ -31,3 +31,10 @@ an object with a `tickets` list. Each item should include `external_id`, `subjec
 The classifier is a baseline TF-IDF + Logistic Regression model. It uses a small
 starter dataset in `data/training_tickets.csv`; replace it with reviewed labels before
 using it for real support operations.
+
+
+## CI and deployment
+
+GitHub Actions runs the pytest suite on pushes and pull requests. The Dockerfile is
+suitable for Cloud Run; configure Cloud SQL and secrets through the service settings.
+See `docs/cloud-run.md` and `docs/release-checklist.md`.
